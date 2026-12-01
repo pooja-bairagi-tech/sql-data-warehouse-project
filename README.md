@@ -1,6 +1,6 @@
 # SQL Data Warehouse Project
 
-**An End-to-End SQL Server Data Warehouse Implementation**
+End-to-end SQL Data Warehouse project using Microsoft SQL Server, ETL, and Medallion Architecture.
 
 ## Project Overview
 
