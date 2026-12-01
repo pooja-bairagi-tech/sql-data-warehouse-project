@@ -1,0 +1,29 @@
+
+# SQL Server and database files
+*.mdf
+*.ldf
+*.bak
+*.trn
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Local configuration
+*.local
